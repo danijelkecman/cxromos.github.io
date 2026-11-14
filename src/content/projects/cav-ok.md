@@ -1,8 +1,8 @@
 ---
 title: "CAV-OK"
 description: "Aviation weather for iPhone, iPad, and iPhone Duo that turns METAR observations and TAF forecasts into a regional picture pilots can read at a glance."
-summary: "An offline-capable aviation weather app with regional heatmaps, route weather, widgets, and Siri shortcuts."
-date: "2026-10-05"
+summary: "An offline-capable aviation weather app with regional heatmaps, decoded TAF forecasts, US and European flight categories, route weather, widgets, and Siri shortcuts."
+date: "2026-11-14"
 appStoreUrl: "https://apps.apple.com/us/app/cxavok/id6809019541"
 heroImage: "/images/projects/cav-ok-ipad-heatmap.png"
 heroAlt: "CAV-OK regional flight-category heatmap on iPad"
@@ -12,8 +12,9 @@ capabilities:
   - "Offline iOS"
 ---
 
-[How to use the app](#how-to-use-cav-ok) · [iPhone Duo](#iphone-duo) · [Widgets](#widgets) ·
-[Siri and Shortcuts](#siri-and-shortcuts) · [Airport downloads](#airport-data-and-settings)
+[New in 1.2](#new-in-version-12) · [How to use the app](#how-to-use-cav-ok) · [iPhone Duo](#iphone-duo) · [Widgets](#widgets) ·
+[Siri and Shortcuts](#siri-and-shortcuts) · [Flight categories](#flight-categories) ·
+[Airport downloads](#airport-data-and-settings)
 
 ## Weather as a region, not a list
 
@@ -30,8 +31,8 @@ or unavailable data is identified instead of being presented as current.
 ## From overview to evidence
 
 The timeline moves through recent observations and into the TAF forecast. A
-station opens into decoded conditions, the raw METAR, observation history, and
-a trend chart. Routes can be entered as airports, navaids, or US fixes, then
+station opens into decoded conditions, the raw METAR, observation history, a
+trend chart, and its TAF decoded into the changes still to come. Routes can be entered as airports, navaids, or US fixes, then
 drawn as great-circle tracks with nearby reporting stations ordered in flight
 sequence.
 
@@ -49,25 +50,42 @@ sequence.
   <a href="/videos/projects/cxavok-review-iphone16pro.mp4">Watch the CAV-OK iPhone demonstration</a>
 </video>
 
-## New in version 1.1
+## New in version 1.2
 
-METAR widgets bring station conditions to the Home Screen and Lock Screen,
-and a Favorites widget compares saved stations. App Intents let Siri and
-Shortcuts report station weather, find the nearest VFR field, estimate runway
-crosswind, or open a station in the app. Say the app's name as **CAVOK**
-("cav okay"), before or after the request.
+Version 1.2 reads the whole TAF, not only its opening forecast. **TEMPO**,
+**INTER**, **BECMG**, **PROB30**, **PROB40**, and **FM** change groups are
+decoded, so the **TAF** slot on the timeline is coloured by the worst
+conditions the forecast allows for at the time shown. In a station's details,
+the newest TAF is listed as what prevails now, followed by every change group
+that has not ended, each with the flight category it brings.
 
-Version 1.1 also adds a layout for iPhone Duo, closed and open, and a new
-launch screen: a dawn horizon with ridgelines marked 2, 5, and 10 km, the
-visibility that CAVOK stands for.
+<figure class="not-prose my-10">
+  <img src="/images/projects/cav-ok-iphone-taf.jpg" alt="CxAVOK station details for Illesheim with the raw TAF and its decoded prevailing forecast and BECMG change group, each with a flight category" class="mx-auto w-full max-w-sm rounded-panel border border-line" loading="lazy" />
+  <figcaption class="mt-3 text-center text-sm text-slate-400">The raw TAF and, below it, what prevails now and the change still to come</figcaption>
+</figure>
 
-The App Store currently offers version 1.0.27. Widgets, Siri, and the iPhone
-Duo layout arrive with version 1.1, which is being prepared for release.
+**Settings → Flight Categories** now offers US or European limits. The
+European scale follows the SERA minima for VFR at an aerodrome and for special
+VFR, and switching recolours the map, the station details, and the widgets
+straight away. See [Flight categories](#flight-categories) for both sets of
+limits.
 
-Airport reference data is now an optional download. Choose **Download** or
-**Cancel** when asked, and use **Settings → Airport Data → Download Data**
-whenever you are ready. The bundled map and airport points remain available
-if you skip it.
+<video controls playsinline muted preload="none" poster="/images/projects/cav-ok-flight-categories-poster.jpg" class="mx-auto max-h-[42rem] w-full max-w-sm rounded-panel border border-line bg-black" aria-label="Switching CxAVOK between European and US flight-category limits">
+  <source src="/videos/projects/cav-ok-flight-categories.mp4" type="video/mp4" />
+  <a href="/videos/projects/cav-ok-flight-categories.mp4">Watch the flight-category switch</a>
+</video>
+
+Crosswind estimates and runway drawings now use true runway headings from the
+airport download instead of the magnetic runway number. Version 1.2 also
+restores weather loading after the weather service began rejecting the app's
+region requests, shows the right station count in the weather region sheet,
+and lists a route waypoint the app cannot place as unresolved instead of
+drawing it to a same-named point on another continent.
+
+Version 1.1, on the App Store now, added METAR and Favorites widgets, Siri and
+Shortcuts actions, layouts for iPhone Duo closed and open, and a launch screen
+with ridgelines marked 2, 5, and 10 km, the visibility that CAVOK stands for.
+Version 1.2 is in testing and will follow.
 
 ## How to use CAV-OK
 
@@ -88,7 +106,13 @@ iPad, or iPhone Duo with iOS or iPadOS 26 or later.
    categories across the reporting stations
 
 Weather is downloaded for the selected region. Larger regions take longer to
-load and contain more stations.
+load and contain more stations. The sheet counts the reporting stations inside
+the circle as you move and resize it.
+
+<figure class="not-prose my-10">
+  <img src="/images/projects/cav-ok-iphone-region.jpg" alt="CxAVOK weather region sheet over Germany with a 300 km radius and 90 reporting stations found" class="mx-auto w-full max-w-sm rounded-panel border border-line" loading="lazy" />
+  <figcaption class="mt-3 text-center text-sm text-slate-400">A 300 km region over Germany holds 90 reporting stations</figcaption>
+</figure>
 
 ### Read the map and timeline
 
@@ -110,7 +134,9 @@ following.
 
 The bottom panel contains half-hour observation slots. Drag across them to
 scrub, press **play** to animate, or choose **TAF** for the forecast. If the
-panel is hidden, tap the chevron on the right edge of the map. Check the
+panel is hidden, tap the chevron on the right edge of the map. The **TAF**
+slot shows the worst the forecast allows for at the current time, counting
+temporary and probable changes. Check the
 report age before reading conditions and tap **Refresh** for the latest
 reports. A patchy newest slot usually means some stations have not reported
 yet; move one slot to the left.
@@ -119,7 +145,10 @@ yet; move one slot to the left.
 
 Tap a station marker or a list entry for decoded wind, gusts, visibility,
 ceiling, temperature, dew point, and QNH. The details include the raw METAR,
-a flight-category trend, report history, and TAF. Touch and hold the raw
+a flight-category trend, report history, and TAF. From version 1.2, the
+newest TAF is decoded below its raw text: what prevails now, then each change
+group that has not ended, with its time window, flight category, and the wind,
+visibility, cloud, and weather it changes. Touch and hold the raw
 report to copy it. Tap the **heart** to save the station.
 
 **Favorite Stations** lists saved stations. **Nearby Stations** lists reports
@@ -141,7 +170,11 @@ reports. Choosing an airport moves the weather region there.
 Enter two or more waypoint codes, such as `EFHK EETN` or `EFHK-EETN`, to draw
 a great-circle route and list reporting stations along it in flight order.
 Routes accept airports, navaids, and US FAA fixes. European en-route fixes
-are not included in the app's openly licensed reference data.
+are not included in the app's openly licensed reference data, so a route
+through one is listed under **Unresolved waypoints** and not drawn. From
+version 1.2, a fix or navaid more than 2,000 km from the point before it is
+treated the same way, so a European fix that shares its name with a US fix no
+longer draws a route across the Atlantic.
 
 <figure class="not-prose my-10">
   <img src="/images/projects/cav-ok-iphone-search.jpg" alt="CxAVOK iPhone search for EFHK showing reporting stations and airport results" class="mx-auto w-full max-w-sm rounded-panel border border-line" loading="lazy" />
@@ -222,8 +255,12 @@ the stored report and state its age. Nearest VFR uses stored weather and
 the last known location, so open the app to update both first. Crosswind
 requires runway data from the airport download.
 
-Crosswind is an estimate: runway numbers represent magnetic headings while
-METAR wind is true, and the reported wind may differ from conditions on final.
+Crosswind is an estimate. From version 1.2 it uses each runway's true
+heading from the airport download, matching the true wind in a METAR. Runways
+without a published heading, and devices that have not downloaded airport data
+again since updating, fall back to the runway number, which is magnetic and
+rounded to 10 degrees. Download again in **Settings → Airport Data** to get the
+true headings. The reported wind may still differ from conditions on final.
 
 ### Airport data and settings
 
@@ -233,8 +270,9 @@ download, tap **Download Data**. After a completed download, the button becomes
 **Download Again**. Both ask you to confirm with **Download** or **Cancel**
 before starting. A progress indicator appears during download and import.
 
-Settings also lets you choose **System**, **Light**, or **Dark** appearance
-and **Metric** or **US** units. Ceilings stay in feet and winds in knots.
+Settings also lets you choose **System**, **Light**, or **Dark** appearance,
+**Metric** or **US** units, and, from version 1.2, **US** or **Europe**
+flight-category limits. Ceilings stay in feet and winds in knots.
 **Data Sources** lists the providers and licences. **More options → Map Detail**
 lets you hide terrain, roads, rivers, urban areas, place names, state borders,
 or latitude lines.
@@ -255,6 +293,32 @@ If a service cannot be reached, the app retains the weather it already has.
 If a widget says **Open CxAVOK to load weather**, open the app and refresh
 the region. Areas far from reporting stations fade out rather than showing
 unsupported weather estimates.
+
+### Flight categories
+
+*Version 1.2 and later.*
+
+Open **More options (•••) → Settings → Flight Categories** and choose **US** or
+**Europe**. The choice applies to the map, the station details, the trend
+chart, the TAF slot, the widgets, and Siri answers, including reports already
+stored on the device.
+
+| Category | US: ceiling or visibility below | Europe: ceiling or visibility below |
+| --- | --- | --- |
+| LIFR | 500 ft or 1 statute mile | 200 ft or 550 m |
+| IFR | 1,000 ft or 3 statute miles | 600 ft or 1,500 m |
+| MVFR | 3,000 ft or 5 statute miles, inclusive | 1,500 ft or 5 km |
+| VFR | clear of every limit above | clear of every limit above |
+
+Europe has no four-step scale of its own. The European limits are those of
+[SERA.5005(b)](https://www.legislation.gov.uk/eur/2012/923/annex/section/5/division/SERA.5005/adopted)
+for VFR at an aerodrome in a control zone, [SERA.5010(c)](https://regulatorylibrary.caa.co.uk/923-2012/Content/Regs/01310_SERA5010_Special_VFR_in_control_zones.htm)
+for special VFR, and the Category I approach minimum for the lowest step.
+
+<figure class="not-prose my-10">
+  <img src="/images/projects/cav-ok-iphone-flight-categories.jpg" alt="CxAVOK settings with the Flight Categories choice of US or Europe and the US limits described below it" class="mx-auto w-full max-w-sm rounded-panel border border-line" loading="lazy" />
+  <figcaption class="mt-3 text-center text-sm text-slate-400">Flight Categories in Settings, with the limits of the chosen scale</figcaption>
+</figure>
 
 ## Interpolating the regional heatmap
 
@@ -321,6 +385,8 @@ $$
 | IFR | 3 | 500 to 999 ft | 1 to under 3 statute miles |
 | LIFR | 4 | below 500 ft | below 1 statute mile |
 
+The table shows the default US limits; with **Europe** selected, the same
+rule applies to the European limits in [Flight categories](#flight-categories).
 The maximum selects the more restrictive measurement. For example, a high
 ceiling cannot make a station VFR when visibility is IFR. A missing
 measurement produces no category rather than treating absent evidence as good
@@ -369,8 +435,9 @@ the order the aircraft reaches them.
 CAV-OK combines live AviationWeather.gov METAR and TAF data with Finnish
 Meteorological Institute observations, a bundled airport and navigation
 database sourced from OurAirports and the FAA, offline vector and relief maps,
-background refresh, and version 1.1 Home Screen and Lock Screen widgets,
-Siri shortcuts, and closed and open iPhone Duo layouts. Airport reference
+background refresh, Home Screen and Lock Screen widgets, Siri shortcuts,
+closed and open iPhone Duo layouts, and, from version 1.2, decoded TAF change
+groups and a choice of US or European flight categories. Airport reference
 downloads are optional and confirmed before they start.
 The heatmap is computed with Metal on the GPU, with a CPU fallback, and its
 raster size is bounded to fit real mobile-device memory.
