@@ -6,7 +6,7 @@ This project is not a raw clone of AstroWind. It is an AstroWind-style implement
 
 ## Positioning
 
-> CxRomos, LLC builds AI-native operational software for aerospace and satellite intelligence, OSINT, risk and financial systems, markets, banking applications, IoT, edge devices, telemetry, and high-consequence decision workflows.
+> CxRomos, LLC builds operational software for aerospace and satellite intelligence, OSINT, risk and financial systems, markets, banking applications, IoT, edge devices, telemetry, and high-consequence decision workflows.
 
 ## Stack
 
