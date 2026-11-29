@@ -3,7 +3,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Button from '../components/Button.astro';
 import PageHeader from '../components/PageHeader.astro';
 ---
-<BaseLayout title="Contact - CxRomos, LLC">
+<BaseLayout
+  title="Contact - CxRomos, LLC"
+  description="Contact CxRomos, LLC for technical partnerships, product development, aerospace and satellite systems, OSINT, risk and financial applications, IoT, or advisory work."
+>
   <PageHeader
     eyebrow="Contact"
     title="Discuss a serious technical problem."
@@ -15,8 +18,32 @@ import PageHeader from '../components/PageHeader.astro';
       <div>Suite 305</div>
       <div>Newark, DE 19713 US</div>
     </address>
-    <div class="mt-10">
+    <div class="mt-10 flex flex-wrap items-center gap-3">
       <Button href="mailto:danijel@cxromos.com">danijel@cxromos.com</Button>
+      <a
+        href="https://www.linkedin.com/in/danijelkecman"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="mono inline-flex items-center gap-2 rounded-chip border border-line-strong px-5 py-3.5 text-body transition-colors hover:border-signal hover:text-bright"
+      >
+        LinkedIn
+        <span aria-hidden="true">&#8599;</span>
+      </a>
+      <a
+        href="https://github.com/cxromos"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="mono inline-flex items-center gap-2 rounded-chip border border-line-strong px-5 py-3.5 text-body transition-colors hover:border-signal hover:text-bright"
+      >
+        GitHub
+        <span aria-hidden="true">&#8599;</span>
+      </a>
+      <a
+        href="/rss.xml"
+        class="mono inline-flex items-center gap-2 rounded-chip border border-line-strong px-5 py-3.5 text-body transition-colors hover:border-signal hover:text-bright"
+      >
+        RSS
+      </a>
     </div>
   </PageHeader>
 </BaseLayout>

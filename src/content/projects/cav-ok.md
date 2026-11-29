@@ -37,10 +37,10 @@ drawn as great-circle tracks with nearby reporting stations ordered in flight
 sequence.
 
 <div class="not-prose my-10 grid grid-cols-2 gap-4">
-  <img src="/images/projects/cav-ok-iphone-heatmap.png" alt="CAV-OK regional flight-category heatmap on iPhone" class="rounded-panel border border-line" loading="lazy" />
-  <img src="/images/projects/cav-ok-iphone-wind.png" alt="CAV-OK wind overlay on iPhone" class="rounded-panel border border-line" loading="lazy" />
-  <img src="/images/projects/cav-ok-iphone-station.png" alt="CAV-OK station details and weather trend on iPhone" class="rounded-panel border border-line" loading="lazy" />
-  <img src="/images/projects/cav-ok-iphone-visibility.png" alt="CAV-OK regional visibility overlay on iPhone" class="rounded-panel border border-line" loading="lazy" />
+  <img src="/images/projects/cav-ok-iphone-heatmap.png" alt="CAV-OK regional flight-category heatmap on iPhone" width="1320" height="2868" class="rounded-panel border border-line" loading="lazy" decoding="async" />
+  <img src="/images/projects/cav-ok-iphone-wind.png" alt="CAV-OK wind overlay on iPhone" width="1320" height="2868" class="rounded-panel border border-line" loading="lazy" decoding="async" />
+  <img src="/images/projects/cav-ok-iphone-station.png" alt="CAV-OK station details and weather trend on iPhone" width="1320" height="2868" class="rounded-panel border border-line" loading="lazy" decoding="async" />
+  <img src="/images/projects/cav-ok-iphone-visibility.png" alt="CAV-OK regional visibility overlay on iPhone" width="1320" height="2868" class="rounded-panel border border-line" loading="lazy" decoding="async" />
 </div>
 
 ## See it in use
@@ -60,7 +60,7 @@ the newest TAF is listed as what prevails now, followed by every change group
 that has not ended, each with the flight category it brings.
 
 <figure class="not-prose my-10">
-  <img src="/images/projects/cav-ok-iphone-taf.jpg" alt="CxAVOK station details for Illesheim with the raw TAF and its decoded prevailing forecast and BECMG change group, each with a flight category" class="mx-auto w-full max-w-sm rounded-panel border border-line" loading="lazy" />
+  <img src="/images/projects/cav-ok-iphone-taf.jpg" alt="CxAVOK station details for Illesheim with the raw TAF and its decoded prevailing forecast and BECMG change group, each with a flight category" width="884" height="1920" class="mx-auto w-full max-w-sm rounded-panel border border-line" loading="lazy" decoding="async" />
   <figcaption class="mt-3 text-center text-sm text-slate-400">The raw TAF and, below it, what prevails now and the change still to come</figcaption>
 </figure>
 
@@ -110,7 +110,7 @@ load and contain more stations. The sheet counts the reporting stations inside
 the circle as you move and resize it.
 
 <figure class="not-prose my-10">
-  <img src="/images/projects/cav-ok-iphone-region.jpg" alt="CxAVOK weather region sheet over Germany with a 300 km radius and 90 reporting stations found" class="mx-auto w-full max-w-sm rounded-panel border border-line" loading="lazy" />
+  <img src="/images/projects/cav-ok-iphone-region.jpg" alt="CxAVOK weather region sheet over Germany with a 300 km radius and 90 reporting stations found" width="884" height="1920" class="mx-auto w-full max-w-sm rounded-panel border border-line" loading="lazy" decoding="async" />
   <figcaption class="mt-3 text-center text-sm text-slate-400">A 300 km region over Germany holds 90 reporting stations</figcaption>
 </figure>
 
@@ -157,7 +157,7 @@ VFR** suggests a nearby field that is. An arrow beside a station shows whether
 its category improved or worsened since the previous report.
 
 <figure class="not-prose my-10">
-  <img src="/images/projects/cav-ok-ipad-station.jpg" alt="CxAVOK on iPad with Helsinki-Vantaa decoded weather, METAR history and TAF beside the regional map" class="w-full rounded-panel border border-line" loading="lazy" />
+  <img src="/images/projects/cav-ok-ipad-station.jpg" alt="CxAVOK on iPad with Helsinki-Vantaa decoded weather, METAR history and TAF beside the regional map" width="1050" height="1400" class="w-full rounded-panel border border-line" loading="lazy" decoding="async" />
   <figcaption class="mt-3 text-sm text-slate-400">On iPad, station details remain beside the map</figcaption>
 </figure>
 
@@ -177,7 +177,7 @@ treated the same way, so a European fix that shares its name with a US fix no
 longer draws a route across the Atlantic.
 
 <figure class="not-prose my-10">
-  <img src="/images/projects/cav-ok-iphone-search.jpg" alt="CxAVOK iPhone search for EFHK showing reporting stations and airport results" class="mx-auto w-full max-w-sm rounded-panel border border-line" loading="lazy" />
+  <img src="/images/projects/cav-ok-iphone-search.jpg" alt="CxAVOK iPhone search for EFHK showing reporting stations and airport results" width="884" height="1920" class="mx-auto w-full max-w-sm rounded-panel border border-line" loading="lazy" decoding="async" />
   <figcaption class="mt-3 text-center text-sm text-slate-400">Search by airport code or name, or enter a route</figcaption>
 </figure>
 
@@ -196,8 +196,8 @@ narrow to clear the clock and Wi-Fi, and widen again on the way down. Drag the
 handle at its top, or tap the handle to step it up a height.
 
 <div class="not-prose my-10 grid grid-cols-2 gap-4">
-  <img src="/images/projects/cav-ok-iphone-duo-heatmap.jpg" alt="CxAVOK on a closed iPhone Duo with the map buttons under the status icons and the overlay picker on top of the weather panel" class="rounded-panel border border-line" loading="lazy" />
-  <img src="/images/projects/cav-ok-iphone-duo-station.jpg" alt="CxAVOK on a closed iPhone Duo showing Helsinki-Vantaa station details in the full-width panel" class="rounded-panel border border-line" loading="lazy" />
+  <img src="/images/projects/cav-ok-iphone-duo-heatmap.jpg" alt="CxAVOK on a closed iPhone Duo with the map buttons under the status icons and the overlay picker on top of the weather panel" width="962" height="1400" class="rounded-panel border border-line" loading="lazy" decoding="async" />
+  <img src="/images/projects/cav-ok-iphone-duo-station.jpg" alt="CxAVOK on a closed iPhone Duo showing Helsinki-Vantaa station details in the full-width panel" width="962" height="1400" class="rounded-panel border border-line" loading="lazy" decoding="async" />
 </div>
 
 Open, the left half is the map, laid out as on any iPhone. The right half
@@ -208,7 +208,7 @@ station on the map switches to **Station** without clearing what you typed in
 **Search**.
 
 <figure class="not-prose my-10">
-  <img src="/images/projects/cav-ok-iphone-duo-open-station.jpg" alt="CxAVOK on an open iPhone Duo with the flight-category map on the left and Helsinki-Vantaa station details, trend, and timeline on the right" class="w-full rounded-panel border border-line" loading="lazy" />
+  <img src="/images/projects/cav-ok-iphone-duo-open-station.jpg" alt="CxAVOK on an open iPhone Duo with the flight-category map on the left and Helsinki-Vantaa station details, trend, and timeline on the right" width="1600" height="1125" class="w-full rounded-panel border border-line" loading="lazy" decoding="async" />
   <figcaption class="mt-3 text-sm text-slate-400">Open, the map and the station details sit side by side</figcaption>
 </figure>
 
@@ -278,7 +278,7 @@ lets you hide terrain, roads, rivers, urban areas, place names, state borders,
 or latitude lines.
 
 <figure class="not-prose my-10">
-  <img src="/images/projects/cav-ok-iphone-settings.jpg" alt="CxAVOK iPhone settings showing appearance, units, stored airport data and Download Again" class="mx-auto w-full max-w-sm rounded-panel border border-line" loading="lazy" />
+  <img src="/images/projects/cav-ok-iphone-settings.jpg" alt="CxAVOK iPhone settings showing appearance, units, stored airport data and Download Again" width="884" height="1920" class="mx-auto w-full max-w-sm rounded-panel border border-line" loading="lazy" decoding="async" />
   <figcaption class="mt-3 text-center text-sm text-slate-400">Airport data settings after a completed download, captured in an earlier build; current downloads require confirmation</figcaption>
 </figure>
 
@@ -316,7 +316,7 @@ for VFR at an aerodrome in a control zone, [SERA.5010(c)](https://regulatorylibr
 for special VFR, and the Category I approach minimum for the lowest step.
 
 <figure class="not-prose my-10">
-  <img src="/images/projects/cav-ok-iphone-flight-categories.jpg" alt="CxAVOK settings with the Flight Categories choice of US or Europe and the US limits described below it" class="mx-auto w-full max-w-sm rounded-panel border border-line" loading="lazy" />
+  <img src="/images/projects/cav-ok-iphone-flight-categories.jpg" alt="CxAVOK settings with the Flight Categories choice of US or Europe and the US limits described below it" width="884" height="1920" class="mx-auto w-full max-w-sm rounded-panel border border-line" loading="lazy" decoding="async" />
   <figcaption class="mt-3 text-center text-sm text-slate-400">Flight Categories in Settings, with the limits of the chosen scale</figcaption>
 </figure>
 

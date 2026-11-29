@@ -3,4 +3,5 @@ dist/
 .astro/
 .env
 .DS_Store
+**/.DS_Store
 

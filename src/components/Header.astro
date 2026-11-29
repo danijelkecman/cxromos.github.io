@@ -76,16 +76,35 @@ const isActive = (href: string) => path === href || path.startsWith(`${href}/`);
   </div>
 </header>
 <script>
+  const header = document.querySelector('header');
   const toggle = document.getElementById('nav-toggle');
   const menu = document.getElementById('mobile-nav');
   const iconOpen = document.getElementById('nav-icon-open');
   const iconClose = document.getElementById('nav-icon-close');
 
-  toggle?.addEventListener('click', () => {
+  const setOpen = (open: boolean) => {
     if (!toggle || !menu) return;
-    const nowHidden = menu.toggleAttribute('hidden');
-    toggle.setAttribute('aria-expanded', String(!nowHidden));
-    iconOpen?.classList.toggle('hidden', !nowHidden);
-    iconClose?.classList.toggle('hidden', nowHidden);
+    menu.toggleAttribute('hidden', !open);
+    toggle.setAttribute('aria-expanded', String(open));
+    iconOpen?.classList.toggle('hidden', open);
+    iconClose?.classList.toggle('hidden', !open);
+  };
+
+  toggle?.addEventListener('click', () => {
+    if (!menu) return;
+    setOpen(menu.hasAttribute('hidden'));
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && menu && !menu.hasAttribute('hidden')) {
+      setOpen(false);
+      toggle?.focus();
+    }
+  });
+
+  document.addEventListener('click', (e) => {
+    if (menu && !menu.hasAttribute('hidden') && header && !header.contains(e.target as Node)) {
+      setOpen(false);
+    }
   });
 </script>

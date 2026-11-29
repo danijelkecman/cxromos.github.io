@@ -13,32 +13,38 @@ export async function getStaticPaths() {
 const { project } = Astro.props;
 const { Content } = await render(project);
 ---
-<BaseLayout title={`${project.data.title} - CxRomos, LLC`} description={project.data.description}>
-  <article class="mx-auto max-w-7xl px-6 py-24 lg:px-8">
-    <a href="/projects" class="text-sm font-medium text-signal transition hover:text-sky-300">
-      ← Projects
+<BaseLayout
+  title={`${project.data.title} - CxRomos, LLC`}
+  description={project.data.description}
+  image={project.data.heroImage}
+  imageAlt={project.data.heroAlt}
+>
+  <article class="mx-auto max-w-7xl px-6 py-16 md:py-24 lg:px-8">
+    <a href="/projects" class="mono inline-flex items-center gap-2 text-muted transition-colors hover:text-signal">
+      <span aria-hidden="true">&larr;</span>
+      Projects
     </a>
 
-    <div class="mt-10 grid items-end gap-8 lg:grid-cols-[minmax(0,1fr)_auto]">
+    <header class="mt-10 grid items-end gap-8 border-b border-line pb-12 lg:grid-cols-[minmax(0,1fr)_auto]">
       <div>
         <div class="flex flex-wrap gap-2">
           {project.data.capabilities.map((capability) => (
-            <span class="rounded-full border border-signal/20 bg-signal/10 px-3 py-1 text-xs font-medium text-sky-200">
+            <span class="mono rounded-chip border border-line bg-ink px-2.5 py-1 text-muted">
               {capability}
             </span>
           ))}
         </div>
-        <h1 class="mt-6 max-w-4xl text-5xl font-semibold tracking-tight text-white md:text-6xl">
+        <h1 class="mt-6 max-w-4xl text-balance text-[2.5rem] font-semibold leading-[1.03] tracking-[-0.02em] text-bright md:text-[3.75rem]">
           {project.data.title}
         </h1>
-        <p class="mt-6 max-w-3xl text-xl leading-8 text-slate-300">{project.data.description}</p>
+        <p class="mt-6 max-w-3xl text-lg leading-8 text-muted">{project.data.description}</p>
       </div>
       {project.data.appStoreUrl ? (
         <a
           href={project.data.appStoreUrl}
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex w-fit rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-signal"
+          class="inline-flex w-fit rounded-panel"
         >
           <img
             src="/images/app-store-badge.svg"
@@ -53,24 +59,30 @@ const { Content } = await render(project);
           href={project.data.externalUrl}
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex w-fit items-center justify-center rounded-full bg-signal px-6 py-3 text-sm font-semibold text-ink transition hover:bg-sky-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-signal"
+          class="mono inline-flex w-fit items-center justify-center gap-2 rounded-chip border border-signal bg-signal px-5 py-3.5 font-medium text-canvas transition-colors hover:border-bright hover:bg-bright"
         >
-          Visit {project.data.title}&nbsp;↗
+          Visit {project.data.title}
+          <span aria-hidden="true">&#8599;</span>
         </a>
       )}
-    </div>
+    </header>
 
     {project.data.heroImage && (
-      <div class="mt-14 max-h-[44rem] overflow-hidden rounded-3xl border border-white/10 bg-panel shadow-soft">
+      <div class="panel ticks mt-12 max-h-[44rem] overflow-hidden bg-ink">
         <img
           src={project.data.heroImage}
           alt={project.data.heroAlt}
           class="h-full w-full object-cover object-top"
+          loading="eager"
+          decoding="async"
+          fetchpriority="high"
         />
       </div>
     )}
 
-    <div class="prose prose-invert prose-slate mt-16 max-w-3xl prose-headings:text-white prose-a:text-signal prose-strong:text-white">
+    <div
+      class="prose prose-invert mt-14 max-w-3xl prose-headings:font-semibold prose-headings:tracking-tight prose-headings:text-bright prose-p:text-body prose-a:text-signal prose-a:no-underline hover:prose-a:underline prose-strong:text-bright prose-li:text-body prose-hr:border-line"
+    >
       <Content />
     </div>
   </article>
